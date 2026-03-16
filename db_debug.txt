@@ -1,0 +1,18 @@
+Ошибка Bitrix: Array
+(
+    [error] => INVALID_CREDENTIALS
+    [error_description] => Invalid request credentials
+)
+
+Ошибка Bitrix: Array
+(
+    [error] => INVALID_CREDENTIALS
+    [error_description] => Invalid request credentials
+)
+
+Ошибка Bitrix: Array
+(
+    [error] => INVALID_CREDENTIALS
+    [error_description] => Invalid request credentials
+)
+
